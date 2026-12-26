@@ -1,34 +1,22 @@
 {
-  "updated_at": "25 Dec 2026",
-  "updated_time": "11:24 PM IST",
+  "updated_at": "26 Dec 2026",
+  "updated_time": "10:27 PM IST",
   "market": "Kottayam",
   "source": "Rubber Board, Govt. of India",
   "source_url": "https://rubberboard.gov.in/public?lang=E",
-  "source_date": "2026-12-24",
+  "source_date": "2026-12-26",
   "prices": {
     "rss4": {
-      "per_kg": 279.5,
-      "per_100kg": 27950.0,
-      "change": "flat",
-      "diff": 0.0
+      "per_kg": 280.5,
+      "per_100kg": 28050.0,
+      "change": "up",
+      "diff": 100.0
     },
     "rss5": {
-      "per_kg": 274.5,
-      "per_100kg": 27450.0,
-      "change": "flat",
-      "diff": 0.0
-    },
-    "isnr20": {
-      "per_kg": 241.0,
-      "per_100kg": 24100.0,
-      "change": "flat",
-      "diff": 0.0
-    },
-    "latex60": {
-      "per_kg": 168.0,
-      "per_100kg": 16800.0,
-      "change": "flat",
-      "diff": 0.0
+      "per_kg": 275.5,
+      "per_100kg": 27550.0,
+      "change": "up",
+      "diff": 100.0
     }
   }
 }
